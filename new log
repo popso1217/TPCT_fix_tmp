@@ -1,2 +1,3 @@
 Test-Path "C:\wamp64\bin\mysql\mysql8.4.7\data\ca.pem"
 config('database.connections.mysql.options');
+is_readable('C:/wamp64/bin/mysql/mysql8.4.7/data/ca.pem');
