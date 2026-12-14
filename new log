@@ -1,6 +1,18 @@
-MYSQL_ATTR_SSL_CA=C:/wamp64/bin/mysql/mysql8.4.7/data/ca.pem
-
-'options' => extension_loaded('pdo_mysql') ? array_filter([
-    PDO::MYSQL_ATTR_SSL_CA => env('MYSQL_ATTR_SSL_CA'),
-    PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT => true,
-]) : [],
+        'mysql' => [
+            'driver' => 'mysql',
+            'host' => '127.0.0.1',
+            'port' => '3306',
+            'database' => 'tpct',
+            'username' => 'orbit',
+            'password' => 'orbit97325291',
+            'unix_socket' => env('DB_SOCKET', ''),
+            'charset' => 'utf8',
+            'collation' => 'utf8_general_ci',
+            'prefix' => '',
+            'strict' => true,
+            'engine' => null,
+            'options' => extension_loaded('pdo_mysql') ? array_filter([
+                PDO::MYSQL_ATTR_SSL_CA => env('MYSQL_ATTR_SSL_CA'),
+                PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT => true,
+            ]) : [],
+        ],
