@@ -1,6 +1,18 @@
-'options' => extension_loaded('pdo_mysql') ? [
-    \Pdo\Mysql::ATTR_SSL_CA =>
-        'C:/wamp64/bin/mysql/mysql8.4.7/data/ca.pem',
+Psy Shell v0.12.10 (PHP 8.5.0 — cli) by Justin Hileman
+> DB::connection('mysql')->select("SHOW SESSION STATUS LIKE 'Ssl_cipher'");
+= [
+    {#5325
+      +"Variable_name": "Ssl_cipher",
+      +"Value": "TLS_AES_256_GCM_SHA384",
+    },
+  ]
 
-    \Pdo\Mysql::ATTR_SSL_VERIFY_SERVER_CERT => false,
-] : [],
+> DB::connection('mysql')->select("SHOW SESSION STATUS LIKE 'Ssl_version'");
+= [
+    {#5316
+      +"Variable_name": "Ssl_version",
+      +"Value": "TLSv1.3",
+    },
+  ]
+
+>     
