@@ -1,1 +1,6 @@
-Get-ChildItem "C:\wamp64\bin\mysql\mysql8.4.7\data\*.pem"
+MYSQL_ATTR_SSL_CA=C:/wamp64/bin/mysql/mysql8.4.7/data/ca.pem
+
+'options' => extension_loaded('pdo_mysql') ? array_filter([
+    PDO::MYSQL_ATTR_SSL_CA => env('MYSQL_ATTR_SSL_CA'),
+    PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT => true,
+]) : [],
