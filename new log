@@ -1,20 +1,11 @@
-> $pdo = new PDO(
-.     'mysql:host=127.0.0.1;port=3306;dbname=tpct',
-.     'aaa',
-.     'aaa',
-.     [
-.         PDO::MYSQL_ATTR_SSL_CA =>
-.             'C:/wamp64/bin/mysql/mysql8.4.7/data/ca.pem',
-.         PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT => false,
-.     ]
-. );
+$pdo = new PDO(
+    'mysql:host=127.0.0.1;port=3306;dbname=tpct',
+    config('database.connections.mysql.username'),
+    config('database.connections.mysql.password'),
+    [
+        \Pdo\Mysql::ATTR_SSL_CA =>
+            'C:/wamp64/bin/mysql/mysql8.4.7/data/ca.pem',
 
-   DEPRECATED  Constant PDO::MYSQL_ATTR_SSL_CA is deprecated since 8.5, use Pdo\Mysql::ATTR_SSL_CA instead.
-
-
-   DEPRECATED  Constant PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT is deprecated since 8.5, use Pdo\Mysql::ATTR_SSL_VERIFY_SERVER_CERT instead.
-
-
-   PDOException  SQLSTATE[HY000] [1045] Access denied for user 'aaa'@'localhost' (using password: YES).
-
->       
+        \Pdo\Mysql::ATTR_SSL_VERIFY_SERVER_CERT => false,
+    ]
+);
