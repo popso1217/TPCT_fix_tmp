@@ -1,5 +1,7 @@
-\Log::info('ACCESS DEBUG', [
-    'params' => $params,
-    'rules' => $this->rules['store'],
-    'errors' => $validator->errors()->toArray(),
-]);
+SELECT VERSION();
+
+SHOW VARIABLES LIKE 'tls_version';
+
+SHOW VARIABLES LIKE 'require_secure_transport';
+
+SHOW VARIABLES LIKE 'datadir';
