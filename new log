@@ -1,18 +1,5 @@
-Psy Shell v0.12.10 (PHP 8.5.0 — cli) by Justin Hileman
-> DB::connection('mysql')->select("SHOW SESSION STATUS LIKE 'Ssl_cipher'");
-= [
-    {#5325
-      +"Variable_name": "Ssl_cipher",
-      +"Value": "TLS_AES_256_GCM_SHA384",
-    },
-  ]
-
-> DB::connection('mysql')->select("SHOW SESSION STATUS LIKE 'Ssl_version'");
-= [
-    {#5316
-      +"Variable_name": "Ssl_version",
-      +"Value": "TLSv1.3",
-    },
-  ]
-
->     
+$cert = openssl_x509_parse(
+    file_get_contents(
+        'C:/wamp64/bin/mysql/mysql8.4.7/data/server-cert.pem'
+    )
+);
