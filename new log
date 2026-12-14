@@ -1,1 +1,2 @@
 DB::connection('mysql')->select("SHOW SESSION STATUS LIKE 'Ssl_cipher'");
+DB::connection('mysql')->select("SHOW SESSION STATUS LIKE 'Ssl_version'");
