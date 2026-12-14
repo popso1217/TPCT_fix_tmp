@@ -1,11 +1,34 @@
-$pdo = new PDO(
-    'mysql:host=127.0.0.1;port=3306;dbname=tpct',
-    config('database.connections.mysql.username'),
-    config('database.connections.mysql.password'),
-    [
-        \Pdo\Mysql::ATTR_SSL_CA =>
-            'C:/wamp64/bin/mysql/mysql8.4.7/data/ca.pem',
+> $pdo = new PDO(
+.     'mysql:host=127.0.0.1;port=3306;dbname=tpct',
+.     config('database.connections.mysql.username'),
+.     config('database.connections.mysql.password'),
+.     [
+.         \Pdo\Mysql::ATTR_SSL_CA =>
+.             'C:/wamp64/bin/mysql/mysql8.4.7/data/ca.pem',
+.
+.         \Pdo\Mysql::ATTR_SSL_VERIFY_SERVER_CERT => false,
+.     ]
+. );
+= PDO {#5435
+    inTransaction: false,
+    attributes: {
+      CASE: NATURAL,
+      ERRMODE: EXCEPTION,
+      AUTOCOMMIT: true,
+      PERSISTENT: false,
+      DRIVER_NAME: "mysql",
+      SERVER_INFO: "Uptime: 7534  Threads: 2  Questions: 531  Slow queries: 0  Opens: 193  Flush tables: 3  Open tables: 112  Queries per second avg: 0.070",
+      ORACLE_NULLS: NATURAL,
+      CLIENT_VERSION: "mysqlnd 8.5.0",
+      SERVER_VERSION: "8.4.7",
+      STATEMENT_CLASS: [
+        "PDOStatement",
+      ],
+      EMULATE_PREPARES: true,
+      CONNECTION_STATUS: "127.0.0.1 via TCP/IP",
+      STRINGIFY_FETCHES: false,
+      DEFAULT_FETCH_MODE: BOTH,
+    },
+  }
 
-        \Pdo\Mysql::ATTR_SSL_VERIFY_SERVER_CERT => false,
-    ]
-);
+>   
