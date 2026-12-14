@@ -1,7 +1,6 @@
-SELECT VERSION();
-
-SHOW VARIABLES LIKE 'tls_version';
-
-SHOW VARIABLES LIKE 'require_secure_transport';
-
-SHOW VARIABLES LIKE 'datadir';
+tls_version
+TLSv1.2,TLSv1.3
+require_secure_transport
+OFF
+datadir
+c:\wamp64\bin\mysql\mysql8.4.7\data\
