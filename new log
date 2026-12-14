@@ -1,2 +1,12 @@
-DB::connection('mysql')->select("SHOW SESSION STATUS LIKE 'Ssl_cipher'");
-DB::connection('mysql')->select("SHOW SESSION STATUS LIKE 'Ssl_version'");
+Psy Shell v0.12.10 (PHP 8.5.0 — cli) by Justin Hileman
+> DB::connection('mysql')->select("SHOW SESSION STATUS LIKE 'Ssl_cipher'");
+
+   Illuminate\Database\QueryException  SQLSTATE[HY000] [2002] Cannot connect to MySQL using SSL (Connection: mysql, SQL: SHOW SESSION STATUS LIKE 'Ssl_cipher').
+
+> DB::connection('mysql')->select("SHOW SESSION STATUS LIKE 'Ssl_cipher'");
+
+   Illuminate\Database\QueryException  SQLSTATE[HY000] [2002] Cannot connect to MySQL using SSL (Connection: mysql, SQL: SHOW SESSION STATUS LIKE 'Ssl_cipher').
+
+> DB::connection('mysql')->select("SHOW SESSION STATUS LIKE 'Ssl_version'");
+
+   Illuminate\Database\QueryException  SQLSTATE[HY000] [2002] Cannot connect to MySQL using SSL (Connection: mysql, SQL: SHOW SESSION STATUS LIKE 'Ssl_version').
