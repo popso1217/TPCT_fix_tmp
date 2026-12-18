@@ -5,7 +5,9 @@
     PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT => false,
 ] : [],
 
-
+'options' => extension_loaded('pdo_mysql') ? [
+    PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT => false,
+] : [],
 
 
 SHOW VARIABLES LIKE 'require_secure_transport';
