@@ -119,3 +119,37 @@ SHOW VARIABLES LIKE 'tls_version';
                 PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT => false,
             ] : [],
         ],
+
+
+========== mysql ==========
+SQLSTATE[HY000] [1045] Access denied for user ''@'localhost' (using password: NO) (Connection: mysql, SQL: SELECT VERSION() AS version)
+
+========== autogate_mysql ==========
+
+   WARNING  Attempt to read property "Value" on null in C:\wamp64\www\TPCT-WMS-Serviceeval()'d code on line 5.
+
+array:6 [
+  "host" => "10.11.32.21"
+  "database" => "CFSOrbit"
+  "mysql_version" => "5.6.30"
+  "require_secure_transport" => null
+  "tls_version" => ""
+  "ssl_cipher" => ""
+] // vendor\psy\psysh\src\ExecutionLoopClosure.php(52) : eval()'d code:5
+
+========== production_mysql ==========
+
+   WARNING  Attempt to read property "Value" on null in C:\wamp64\www\TPCT-WMS-Serviceeval()'d code on line 5.
+
+array:6 [
+  "host" => "10.11.32.21"
+  "database" => "tpctwms"
+  "mysql_version" => "5.6.30"
+  "require_secure_transport" => null
+  "tls_version" => ""
+  "ssl_cipher" => ""
+] // vendor\psy\psysh\src\ExecutionLoopClosure.php(52) : eval()'d code:5
+>                                                                                                                       
+
+
+
