@@ -10,6 +10,48 @@
 ] : [],
 
 
+
+
+foreach (['mysql', 'autogate_mysql', 'production_mysql'] as $name) {
+    echo "\n========== {$name} ==========\n";
+
+    try {
+        $db = DB::connection($name);
+
+        dump([
+            'host' => $db->getConfig('host'),
+            'database' => $db->getDatabaseName(),
+            'mysql_version' => $db->selectOne(
+                "SELECT VERSION() AS version"
+            )->version,
+            'require_secure_transport' => $db->selectOne(
+                "SHOW VARIABLES LIKE 'require_secure_transport'"
+            )->Value,
+            'tls_version' => $db->selectOne(
+                "SHOW SESSION STATUS LIKE 'Ssl_version'"
+            )->Value,
+            'ssl_cipher' => $db->selectOne(
+                "SHOW SESSION STATUS LIKE 'Ssl_cipher'"
+            )->Value,
+        ]);
+
+    } catch (\Throwable $e) {
+        echo $e->getMessage() . PHP_EOL;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
 SHOW VARIABLES LIKE 'require_secure_transport';
 SHOW VARIABLES LIKE 'tls_version';
 
