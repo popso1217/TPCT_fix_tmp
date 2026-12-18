@@ -1,2 +1,17 @@
-SHOW VARIABLES LIKE 'require_secure_transport';
-SHOW VARIABLES LIKE 'tls_version';
+PS C:\wamp64\www\TPCT-WMS-Service> php artisan tinker
+Psy Shell v0.12.9 (PHP 8.4.0 — cli) by Justin Hileman
+> SHOW VARIABLES LIKE 'require_secure_transport';
+
+   PARSE ERROR  PHP Parse error: Syntax error, unexpected T_STRING in vendor\psy\psysh\src\Exception\ParseErrorException.php on line 44.
+
+> SHOW VARIABLES LIKE 'require_secure_transport'
+
+   PARSE ERROR  PHP Parse error: Syntax error, unexpected T_STRING in vendor\psy\psysh\src\Exception\ParseErrorException.php on line 44.
+
+> SHOW VARIABLES LIKE 'require_secure_transport';
+
+   PARSE ERROR  PHP Parse error: Syntax error, unexpected T_STRING in vendor\psy\psysh\src\Exception\ParseErrorException.php on line 44.
+
+> SHOW VARIABLES LIKE 'tls_version';
+
+   PARSE ERROR  PHP Parse error: Syntax error, unexpected T_STRING in vendor\psy\psysh\src\Exception\ParseErrorException.php on line 44.
